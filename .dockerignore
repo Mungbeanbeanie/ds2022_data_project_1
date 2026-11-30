@@ -1,0 +1,5 @@
+output/
+.git
+.remember
+__pycache__/
+.pytest_cache/
